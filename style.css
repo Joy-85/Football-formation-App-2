@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+img{
+    max-width: 100%;
+}
+
+select{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #2c3e50;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    min-width: 250px;
+}
+
+
+.wrapper{
+    background-position:  center; 
+    background-size: contain; 
+    background-repeat: no-repeat;  
+    position: relative;
+    border: 1px solid green;
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    height: 650px;
+    border-radius: 10px;
+    /* overflow: hidden; */
+    /* height: 500px;
+    margin: 2rem 4rem; */
+    
+}
+
+.wrapper > img{
+    position: absolute;
+    width: 800px !important;
+    height: 100%;
+    z-index: -1;
+    
+}
+.container{
+    /* position: absolute; */
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    width: 100%;
+    height: 80%;
+} 
+.grid-item{
+    border: 1px solid red;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.keeper{
+    /* position: absolute; */
+    /* bottom: 0%; */
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 20%;
+    align-items: center;
+    border: 2px solid purple;
+}
+#image-cover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.image-container{
+    /* border: 1px solid black; */
+    width: 90px;
+    height: 90px;
+}
+.image{
+    background-image: url("./images/Screenshot_2025-12-29_161648-removebg-preview.png");
+    background-position:  center; 
+    background-size: contain;
+    background-repeat: no-repeat; 
+    display: block;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+#five{
+    width: 90%;
+    border: none;
+}
+
+.number{
+    display: block;
+}
+.position{
+    display: none;
+}
+.wrapper input{
+    background: transparent;
+    border: 0;
+    color: black;
+    font-weight: 600;
+    width: 100px;
+    text-align: center;
+}
